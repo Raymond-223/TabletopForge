@@ -1,20 +1,22 @@
 <div align="center">
 
-# 桌面场景生成 · TabletopForge
+<h1>桌面场景生成 · TabletopForge</h1>
 
-**照片引导的桌面场景重建 · 程序化建模 · OpenGL 实时 PBR 渲染**
+<p><b>照片引导的桌面场景重建 · 程序化建模 · OpenGL 实时 PBR 渲染</b></p>
 
-[![License](https://img.shields.io/badge/License-MPL%202.0-2b7de9?style=flat-square)](LICENSES/Dandelion_MPL-2.0.txt)
-![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square)
-![OpenGL](https://img.shields.io/badge/OpenGL-3.3%20Core-5586a4?style=flat-square)
-![C++](https://img.shields.io/badge/Language-C%2B%2B20-00599c?style=flat-square)
-[![Framework](https://img.shields.io/badge/Framework-Dandelion-7e57c2?style=flat-square)](https://github.com/XJTU-Graphics/dandelion)
+<p>
+<a href="LICENSES/Dandelion_MPL-2.0.txt"><img src="https://img.shields.io/badge/License-MPL%202.0-2b7de9?style=flat-square" alt="License"></a>
+<img src="https://img.shields.io/badge/Platform-Windows%20x64-0078d4?style=flat-square" alt="Platform">
+<img src="https://img.shields.io/badge/OpenGL-3.3%20Core-5586a4?style=flat-square" alt="OpenGL">
+<img src="https://img.shields.io/badge/Language-C%2B%2B20-00599c?style=flat-square" alt="C++20">
+<a href="https://github.com/XJTU-Graphics/dandelion"><img src="https://img.shields.io/badge/Framework-Dandelion-7e57c2?style=flat-square" alt="Framework"></a>
+</p>
 
-![Course](https://img.shields.io/badge/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6-%E8%AF%BE%E7%A8%8B%E9%A2%98%E7%9B%AE%E4%B8%80-8e44ad?style=flat-square)
+<p><img src="https://img.shields.io/badge/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6-%E8%AF%BE%E7%A8%8B%E9%A2%98%E7%9B%AE%E4%B8%80-8e44ad?style=flat-square" alt="Course"></p>
 
 <a href="previews/overview.png"><img src="previews/overview.png" width="700" alt="场景总览"></a>
 
-<sub>场景总览 — 圆桌、靠垫、游戏手柄、纸巾包、矿泉水瓶与接影地面（实时视口导出）</sub>
+<p><sub>场景总览 — 圆桌、靠垫、游戏手柄、纸巾包、矿泉水瓶与接影地面（实时视口导出）</sub></p>
 
 </div>
 
