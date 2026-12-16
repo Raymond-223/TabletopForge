@@ -1,0 +1,135 @@
+{
+  "table_radius": 0.4,
+  "table_height": 0.72,
+  "camera": {
+    "position": [
+      0.65,
+      1.55,
+      1.55
+    ],
+    "target": [
+      0,
+      0.49,
+      0
+    ],
+    "near_plane": 0.01,
+    "far_plane": 40,
+    "fov_y_degrees": 38,
+    "aspect_ratio": 1.5,
+    "perspective": true
+  },
+  "objects": {
+    "cushion": {
+      "size": [
+        0.43,
+        0.105,
+        0.41
+      ],
+      "position": [
+        0.11334668299041263,
+        0.72,
+        0.09028117374527365
+      ],
+      "yaw": -59.1799028882225
+    },
+    "controller": {
+      "size": [
+        0.16,
+        0.05,
+        0.12
+      ],
+      "position": [
+        -0.17461607946654564,
+        0.725,
+        -0.14889358883904716
+      ],
+      "yaw": 1.3498735866403422
+    },
+    "tissue": {
+      "size": [
+        0.136,
+        0.05,
+        0.096
+      ],
+      "position": [
+        0.049370183017333355,
+        0.72,
+        -0.24063562036232544
+      ],
+      "yaw": 7.202557379425457
+    },
+    "bottle": {
+      "size": [
+        0.058,
+        0.17,
+        0.058
+      ],
+      "position": [
+        -0.21434625789034126,
+        0.72,
+        0.14705141988367829
+      ],
+      "yaw": 0
+    }
+  },
+  "lights": [
+    {
+      "position": [
+        -1.5,
+        2.4,
+        1.2
+      ],
+      "intensity": 18,
+      "color": [
+        1,
+        0.88,
+        0.72
+      ],
+      "enabled": true
+    },
+    {
+      "position": [
+        1.4,
+        1.5,
+        -0.9
+      ],
+      "intensity": 9,
+      "color": [
+        0.45,
+        0.65,
+        1
+      ],
+      "enabled": true
+    },
+    {
+      "position": [
+        -0.8,
+        1,
+        -1.4
+      ],
+      "intensity": 12,
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "enabled": true
+    },
+    {
+      "position": [
+        0,
+        0.2,
+        1.2
+      ],
+      "intensity": 10,
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "enabled": false
+    }
+  ],
+  "ambient_strength": 0.18,
+  "environment_strength": 0.25
+}

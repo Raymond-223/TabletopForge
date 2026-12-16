@@ -1,0 +1,96 @@
+{
+  "cushion_top.jpg": {
+    "photo": "cb2643034b713d4c1c86b7f706762b2a.jpg",
+    "quad": [
+      [
+        500,
+        991
+      ],
+      [
+        973,
+        652
+      ],
+      [
+        1198,
+        1191
+      ],
+      [
+        845,
+        1500
+      ]
+    ],
+    "cleanup": "Rectified map cropped to inner fabric [45,35,970,880]"
+  },
+  "tissue_top.jpg": {
+    "photo": "cb2643034b713d4c1c86b7f706762b2a.jpg",
+    "quad": [
+      [
+        700,
+        543
+      ],
+      [
+        894,
+        526
+      ],
+      [
+        915,
+        660
+      ],
+      [
+        713,
+        679
+      ]
+    ],
+    "cleanup": "crop rectified map to [20,5,745,420] to remove surrounding table"
+  },
+  "fabric.jpg": {
+    "photo": "cb2643034b713d4c1c86b7f706762b2a.jpg",
+    "crop": [
+      820,
+      1020,
+      990,
+      1190
+    ]
+  },
+  "carpet.jpg": {
+    "photo": "cb2643034b713d4c1c86b7f706762b2a.jpg",
+    "crop": [
+      655,
+      230,
+      695,
+      270
+    ]
+  },
+  "controller_top.jpg": {
+    "photo": "cb2643034b713d4c1c86b7f706762b2a.jpg",
+    "crop": [
+      330,
+      565,
+      620,
+      850
+    ],
+    "mask": "white casing threshold + external contour fill"
+  },
+  "bottle_label.jpg": {
+    "photo": "007da8d8facfe48c8f70fe191cfe9290.jpg",
+    "quad": [
+      [
+        486.0,
+        604.0
+      ],
+      [
+        571.0,
+        587.0
+      ],
+      [
+        581.0,
+        616.0
+      ],
+      [
+        498.0,
+        639.0
+      ]
+    ],
+    "note": "visible strip repeated around the bottle; hidden print unknown"
+  }
+}

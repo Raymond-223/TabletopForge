@@ -1,0 +1,18 @@
+[
+  "assimp/LICENSE",
+  "glad/LICENSE",
+  "glfw/LICENSE.md",
+  "imgui/LICENSE.txt",
+  "spdlog/LICENSE",
+  "stb/LICENSE",
+  "assimp/contrib/clipper/License.txt",
+  "assimp/contrib/draco/LICENSE",
+  "assimp/contrib/earcut-hpp/LICENSE",
+  "assimp/contrib/googletest/LICENSE",
+  "assimp/contrib/openddlparser/LICENSE",
+  "assimp/contrib/poly2tri/LICENSE",
+  "assimp/contrib/pugixml/LICENSE.md",
+  "assimp/contrib/rapidjson/license.txt",
+  "assimp/contrib/zlib/LICENSE",
+  "assimp/contrib/utf8cpp/doc/LICENSE"
+]

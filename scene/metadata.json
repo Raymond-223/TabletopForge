@@ -1,0 +1,2149 @@
+{
+  "main_camera": {
+    "position": [
+      0.65,
+      1.55,
+      1.55
+    ],
+    "target": [
+      0,
+      0.49,
+      0
+    ],
+    "near_plane": 0.01,
+    "far_plane": 40,
+    "fov_y_degrees": 38,
+    "aspect_ratio": 1.5,
+    "perspective": true
+  },
+  "camera": {
+    "position": [
+      0.65,
+      1.55,
+      1.55
+    ],
+    "target": [
+      0,
+      0.49,
+      0
+    ],
+    "near_plane": 0.01,
+    "far_plane": 40,
+    "fov_y_degrees": 38,
+    "aspect_ratio": 1.5,
+    "perspective": true
+  },
+  "lights": [
+    {
+      "position": [
+        -1.5,
+        2.4,
+        1.2
+      ],
+      "intensity": 18,
+      "color": [
+        1,
+        0.88,
+        0.72
+      ],
+      "enabled": true
+    },
+    {
+      "position": [
+        1.4,
+        1.5,
+        -0.9
+      ],
+      "intensity": 9,
+      "color": [
+        0.45,
+        0.65,
+        1
+      ],
+      "enabled": true
+    },
+    {
+      "position": [
+        -0.8,
+        1,
+        -1.4
+      ],
+      "intensity": 12,
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "enabled": true
+    },
+    {
+      "position": [
+        0,
+        0.2,
+        1.2
+      ],
+      "intensity": 10,
+      "color": [
+        1,
+        1,
+        1
+      ],
+      "enabled": false
+    }
+  ],
+  "ambient_strength": 0.18,
+  "environment_strength": 0.25,
+  "enable_shadows": true,
+  "groups": [
+    {
+      "filename": "table.obj",
+      "metadata": {
+        "name": "table",
+        "objects_info": {
+          "Woodgrain_table": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.36,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Chrome_base": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.18,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Chrome_column": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.18,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Mount_plate": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Mount_fastener_0": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.18,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Mount_fastener_1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.18,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Mount_fastener_2": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.18,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Mount_fastener_3": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.18,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          }
+        },
+        "transform": {
+          "translation": [
+            0.0,
+            0.362,
+            0.0
+          ],
+          "rotation": [
+            0,
+            0.0,
+            0,
+            1.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            0.0,
+            0.362,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        },
+        "initial_transform": {
+          "translation": [
+            0.0,
+            0.362,
+            0.0
+          ],
+          "rotation": [
+            0,
+            0.0,
+            0,
+            1.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            0.0,
+            0.362,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        }
+      }
+    },
+    {
+      "filename": "cushion.obj",
+      "metadata": {
+        "name": "cushion",
+        "objects_info": {
+          "Cushion_upper_fabric": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.88,
+              "ior": 1.48,
+              "normal_strength": 0.25,
+              "normal_map": "scene/textures/cushion_top_normal.png",
+              "roughness_map": "scene/textures/cushion_top_rough.png"
+            }
+          },
+          "Cushion_lower_fabric": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.9,
+              "ior": 1.48,
+              "normal_strength": 0.25,
+              "normal_map": "scene/textures/fabric_normal.png",
+              "roughness_map": "scene/textures/fabric_rough.png"
+            }
+          },
+          "Continuous_sewn_piping": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.9,
+              "ior": 1.48,
+              "normal_strength": 0.25,
+              "normal_map": "scene/textures/fabric_normal.png",
+              "roughness_map": "scene/textures/fabric_rough.png"
+            }
+          },
+          "Fabric_tag": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.34,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Concealed_zipper": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.5,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Zipper_teeth": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.5,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          }
+        },
+        "transform": {
+          "translation": [
+            0.11106675164394955,
+            0.7711872983716886,
+            0.08645960167930196
+          ],
+          "rotation": [
+            0,
+            -0.4937893666328332,
+            0,
+            0.8695815438475827
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            -0.0044500000000000095,
+            0.05118729837168866,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        },
+        "initial_transform": {
+          "translation": [
+            0.11106675164394955,
+            0.7711872983716886,
+            0.08645960167930196
+          ],
+          "rotation": [
+            0,
+            -0.4937893666328332,
+            0,
+            0.8695815438475827
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            -0.0044500000000000095,
+            0.05118729837168866,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        }
+      }
+    },
+    {
+      "filename": "tissue.obj",
+      "metadata": {
+        "name": "tissue",
+        "objects_info": {
+          "Printed_soft_package": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.36,
+              "ior": 1.48,
+              "normal_strength": 0.18,
+              "normal_map": "scene/textures/tissue_top_normal.png",
+              "roughness_map": "scene/textures/tissue_top_rough.png"
+            }
+          },
+          "Crimped_side_0": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.4,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Crimped_side_1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.48,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Crimped_side_2": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.4,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Crimped_side_3": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.48,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "End_heat_seal_-1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.48,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "End_heat_seal_1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.48,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Folded_bottom": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.4,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          }
+        },
+        "transform": {
+          "translation": [
+            0.049370183017333355,
+            0.7450943146269321,
+            -0.24063562036232544
+          ],
+          "rotation": [
+            0,
+            0.06281279282108955,
+            0,
+            0.9980253268620065
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            0.0,
+            0.025094314626932127,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        },
+        "initial_transform": {
+          "translation": [
+            0.049370183017333355,
+            0.7450943146269321,
+            -0.24063562036232544
+          ],
+          "rotation": [
+            0,
+            0.06281279282108955,
+            0,
+            0.9980253268620065
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            0.0,
+            0.025094314626932127,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        }
+      }
+    },
+    {
+      "filename": "bottle.obj",
+      "metadata": {
+        "name": "bottle",
+        "objects_info": {
+          "Clear_PET_shell": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.06,
+              "ior": 1.575,
+              "normal_strength": 0.18,
+              "absorption": [
+                0.3,
+                0.12,
+                0.06
+              ],
+              "thickness_scale": 0.025,
+              "transmission": 1
+            }
+          },
+          "Red_printed_label": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.46,
+              "ior": 1.48,
+              "normal_strength": 0.18,
+              "surface": 6,
+              "normal_map": "scene/textures/bottle_label_normal.png",
+              "roughness_map": "scene/textures/bottle_label_rough.png"
+            }
+          },
+          "Tamper_ring": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.5,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Continuous_neck_thread": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.06,
+              "ior": 1.575,
+              "normal_strength": 0.18,
+              "absorption": [
+                0.3,
+                0.12,
+                0.06
+              ],
+              "thickness_scale": 0.025,
+              "transmission": 1
+            }
+          },
+          "Water_volume": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.04,
+              "ior": 1.333,
+              "normal_strength": 0.18,
+              "absorption": [
+                1.8,
+                0.55,
+                0.25
+              ],
+              "thickness_scale": 1,
+              "transmission": 1
+            }
+          }
+        },
+        "transform": {
+          "translation": [
+            -0.21382896041645913,
+            0.8059999999999999,
+            0.14705141988367829
+          ],
+          "rotation": [
+            0,
+            0.0,
+            0,
+            1.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            0.00051729747388214,
+            0.08600000000000001,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        },
+        "initial_transform": {
+          "translation": [
+            -0.21382896041645913,
+            0.8059999999999999,
+            0.14705141988367829
+          ],
+          "rotation": [
+            0,
+            0.0,
+            0,
+            1.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            0.00051729747388214,
+            0.08600000000000001,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        }
+      }
+    },
+    {
+      "filename": "controller.obj",
+      "metadata": {
+        "name": "controller",
+        "objects_info": {
+          "Unified_white_shell": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.33,
+              "ior": 1.48,
+              "normal_strength": 0.18,
+              "normal_map": "scene/textures/controller_top_normal.png",
+              "roughness_map": "scene/textures/controller_top_rough.png"
+            }
+          },
+          "Black_lower_shell": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Controller_case_seam": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Stick_socket_0": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Orange_stick_ring0": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.4,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Rubber_stick0": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Stick_grip_rim_0": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Stick_socket_1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Orange_stick_ring1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.4,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Rubber_stick1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Stick_grip_rim_1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Beveled_Dpad": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Face_button0": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Face_button1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Face_button2": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Face_button3": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Menu_button0": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          },
+          "Menu_button1": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.82,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          }
+        },
+        "transform": {
+          "translation": [
+            -0.1783856666645878,
+            0.74625,
+            -0.1535034588599164
+          ],
+          "rotation": [
+            0,
+            0.01177959684862374,
+            0,
+            0.9999306181421208
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            -0.0036599437849450453,
+            0.02125,
+            -0.004697392973128232
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        },
+        "initial_transform": {
+          "translation": [
+            -0.1783856666645878,
+            0.74625,
+            -0.1535034588599164
+          ],
+          "rotation": [
+            0,
+            0.01177959684862374,
+            0,
+            0.9999306181421208
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            -0.0036599437849450453,
+            0.02125,
+            -0.004697392973128232
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        }
+      }
+    },
+    {
+      "filename": "ground.obj",
+      "metadata": {
+        "name": "ground",
+        "objects_info": {
+          "Shadow_floor": {
+            "center": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scaling": [
+              1,
+              1,
+              1
+            ],
+            "mass": 1,
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "force": [
+              0,
+              0,
+              0
+            ],
+            "casts_shadow": true,
+            "receives_shadow": true,
+            "surface_material": {
+              "roughness": 0.95,
+              "ior": 1.48,
+              "normal_strength": 0.18
+            }
+          }
+        },
+        "transform": {
+          "translation": [
+            0.0,
+            -0.006,
+            0.0
+          ],
+          "rotation": [
+            0,
+            0.0,
+            0,
+            1.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            0.0,
+            -0.006,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        },
+        "initial_transform": {
+          "translation": [
+            0.0,
+            -0.006,
+            0.0
+          ],
+          "rotation": [
+            0,
+            0.0,
+            0,
+            1.0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "pivot": [
+            0.0,
+            -0.006,
+            0.0
+          ],
+          "visible": true,
+          "casts_shadow": true,
+          "receives_shadow": true
+        }
+      }
+    }
+  ]
+}

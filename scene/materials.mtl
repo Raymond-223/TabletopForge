@@ -1,0 +1,108 @@
+newmtl tabletop
+Ka .15 .15 .15
+Kd 0.16 0.145 0.12
+Ks 0.6 0.6 0.6
+Ns 100
+d 1
+newmtl chrome
+Ka .15 .15 .15
+Kd 0.91 0.92 0.94
+Ks 0.95 0.95 0.95
+Ns 200
+d 1
+newmtl fabric
+Ka .15 .15 .15
+Kd 1 1 1
+Ks 0.025 0.025 0.025
+Ns 8
+d 1
+map_Kd textures/fabric_albedo.png
+newmtl cushion_photo
+Ka .15 .15 .15
+Kd 1 1 1
+Ks 0.025 0.025 0.025
+Ns 8
+d 1
+map_Kd textures/cushion_top_albedo.png
+newmtl plastic_white
+Ka .15 .15 .15
+Kd 0.8 0.79 0.77
+Ks 0.18 0.18 0.18
+Ns 65
+d 1
+newmtl controller_photo
+Ka .15 .15 .15
+Kd 1 1 1
+Ks 0.12 0.12 0.12
+Ns 55
+d 1
+map_Kd textures/controller_top_albedo.png
+newmtl rubber
+Ka .15 .15 .15
+Kd 0.022 0.024 0.027
+Ks 0.08 0.08 0.08
+Ns 20
+d 1
+newmtl orange
+Ka .15 .15 .15
+Kd 0.57 0.18 0.035
+Ks 0.25 0.25 0.25
+Ns 55
+d 1
+newmtl tissue_photo
+Ka .15 .15 .15
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 55
+d 1
+map_Kd textures/tissue_top_albedo.png
+newmtl tissue_green
+Ka .15 .15 .15
+Kd 0.56 0.72 0.12
+Ks 0.15 0.15 0.15
+Ns 55
+d 1
+newmtl tissue_seal
+Ka .15 .15 .15
+Kd 0.76 0.82 0.55
+Ks 0.12 0.12 0.12
+Ns 50
+d 1
+newmtl glass
+Ka .15 .15 .15
+Kd 0.65 0.71 0.74
+Ks 0.9 0.9 0.9
+Ns 180
+d 0.015
+newmtl water
+Ka .15 .15 .15
+Kd 0.62 0.67 0.67
+Ks 0.65 0.65 0.65
+Ns 120
+d 0.005
+newmtl red_label
+Ka .15 .15 .15
+Kd 1 1 1
+Ks 0.18 0.18 0.18
+Ns 60
+d 1
+map_Kd textures/bottle_label_albedo.png
+newmtl red_ring
+Ka .15 .15 .15
+Kd 0.66 0.025 0.035
+Ks 0.35 0.35 0.35
+Ns 80
+d 1
+newmtl carpet
+Ka .15 .15 .15
+Kd 0.65 0.65 0.65
+Ks 0.02 0.02 0.02
+Ns 4
+d 1
+map_Kd textures/carpet.jpg
+newmtl seam
+Ka .15 .15 .15
+Kd 0.38 0.33 0.27
+Ks 0.01 0.01 0.01
+Ns 5
+d 1

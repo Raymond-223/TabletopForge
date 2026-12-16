@@ -1,0 +1,32 @@
+{
+  "cushion_top": {
+    "source": "cushion_top.jpg",
+    "albedo": "bounded low-frequency illumination normalization; not measured intrinsic albedo",
+    "normal": "high-frequency luminance gradient estimate, not scanned normals",
+    "roughness_base": 0.88
+  },
+  "fabric": {
+    "source": "fabric.jpg",
+    "albedo": "bounded low-frequency illumination normalization; not measured intrinsic albedo",
+    "normal": "high-frequency luminance gradient estimate, not scanned normals",
+    "roughness_base": 0.9
+  },
+  "tissue_top": {
+    "source": "tissue_top.jpg",
+    "albedo": "bounded low-frequency illumination normalization; not measured intrinsic albedo",
+    "normal": "high-frequency luminance gradient estimate, not scanned normals",
+    "roughness_base": 0.36
+  },
+  "controller_top": {
+    "source": "controller_top.jpg",
+    "albedo": "bounded low-frequency illumination normalization; not measured intrinsic albedo",
+    "normal": "high-frequency luminance gradient estimate, not scanned normals",
+    "roughness_base": 0.33
+  },
+  "bottle_label": {
+    "source": "bottle_label.jpg",
+    "albedo": "bounded low-frequency illumination normalization; not measured intrinsic albedo",
+    "normal": "high-frequency luminance gradient estimate, not scanned normals",
+    "roughness_base": 0.46
+  }
+}

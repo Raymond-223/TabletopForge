@@ -1,0 +1,84 @@
+[
+  {
+    "asset": "table",
+    "source": "photo-guided procedural mesh; see tools/generate_scene.py and texture_manifest.json",
+    "triangles": 7372,
+    "estimated_size": null,
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "asset": "cushion",
+    "source": "photo-guided procedural mesh; see tools/generate_scene.py and texture_manifest.json",
+    "triangles": 60084,
+    "estimated_size": [
+      0.43,
+      0.105,
+      0.41
+    ],
+    "position": [
+      0.11334668299041263,
+      0.72,
+      0.09028117374527365
+    ]
+  },
+  {
+    "asset": "tissue",
+    "source": "photo-guided procedural mesh; see tools/generate_scene.py and texture_manifest.json",
+    "triangles": 25632,
+    "estimated_size": [
+      0.136,
+      0.05,
+      0.096
+    ],
+    "position": [
+      0.049370183017333355,
+      0.72,
+      -0.24063562036232544
+    ]
+  },
+  {
+    "asset": "bottle",
+    "source": "photo-guided procedural mesh; see tools/generate_scene.py and texture_manifest.json",
+    "triangles": 40544,
+    "estimated_size": [
+      0.058,
+      0.17,
+      0.058
+    ],
+    "position": [
+      -0.21434625789034126,
+      0.72,
+      0.14705141988367829
+    ]
+  },
+  {
+    "asset": "controller",
+    "source": "photo-guided procedural mesh; see tools/generate_scene.py and texture_manifest.json",
+    "triangles": 17164,
+    "estimated_size": [
+      0.16,
+      0.05,
+      0.12
+    ],
+    "position": [
+      -0.17461607946654564,
+      0.725,
+      -0.14889358883904716
+    ]
+  },
+  {
+    "asset": "ground",
+    "source": "photo-guided procedural mesh; see tools/generate_scene.py and texture_manifest.json",
+    "triangles": 2,
+    "estimated_size": null,
+    "position": [
+      0,
+      0,
+      0
+    ]
+  }
+]
